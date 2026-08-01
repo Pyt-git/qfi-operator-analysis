@@ -13,4 +13,4 @@ This paper will then explore the edge cases of continuous-mixture QFI with a mod
 - Weierstrass functional applications
 - Spectral flow on QFI operators
 
-
+For full project description, see: github.com/Pyt-git/qfi-operator-analysis/biob/main/docs/index.md
